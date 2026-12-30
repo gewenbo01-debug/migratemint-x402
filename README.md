@@ -1,6 +1,8 @@
 # MigrateMint x402 · Zero-Downtime SQL & Prisma/Drizzle Migration Lock Auditor
 
 [![MCP Connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/migratemint-x402/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/migratemint-x402)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-migratemint-x402-bcb42f97/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-migratemint-x402-bcb42f97)
+
 
 Zero-dependency deterministic SQL migration safety auditor & 3-phase Expand-Contract rewriter for **Postgres, Supabase, Prisma, Drizzle, and Alembic** via **x402 ($0.002 Base USDC)**, **Streamable HTTP / stdio MCP**, and **CLI**.
 
