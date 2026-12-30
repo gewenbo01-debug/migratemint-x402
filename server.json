@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/migratemint-x402",
+  "description": "Zero-DB Postgres/Prisma/Drizzle SQL migration lock auditor, 3-phase expand-contract rewriter & CI gate.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/migratemint-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://migratemint.psyverse.fun/mcp"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "migratemint-x402",
+  "version": "1.0.0",
+  "description": "Zero-DB Postgres, Prisma, Drizzle & Supabase SQL migration lock auditor, 3-phase expand-contract rollout rewriter, and Atlas/Bytebase ($99/mo) TCO alternative via x402 ($0.002 Base USDC), Streamable HTTP MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "migratemint-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "postgres-migrations",
+    "zero-downtime-migration",
+    "prisma-migrations",
+    "drizzle-kit",
+    "supabase-migrations",
+    "lock-timeout",
+    "expand-contract",
+    "ai-agent-tools",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
