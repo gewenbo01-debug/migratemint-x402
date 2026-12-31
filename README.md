@@ -24,5 +24,5 @@ Zero-dependency deterministic SQL migration safety auditor & 3-phase Expand-Cont
   npx -y github:gewenbo01-debug/migratemint-x402 --rewrite --sample
   npx -y github:gewenbo01-debug/migratemint-x402 --scan-dir ./prisma/migrations
   ```
-- **$19 MIT Self-Hosted Kit / $59 All-112-Kit Bundle**: https://sovereign-ai.psyverse.fun
+- **$19 MIT Self-Hosted Kit / $59 All-119-Kit Bundle**: https://sovereign-ai.psyverse.fun
 - **Sovereign Payment Portal**: https://psyverse.fun/payment
